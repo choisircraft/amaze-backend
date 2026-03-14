@@ -2,7 +2,7 @@ import os
 from datetime import timedelta
 
 class Settings:
-    DATABASE_URL: str = os.environ.get("DATABASE_URL", "postgresql://postgres1:postgres@localhost:5432/erp")
+    DATABASE_URL: str = os.environ.get("DATABASE_URL", "postgresql://postgres1:postgres@localhost:5433/erp")
     JWT_SECRET: str = os.environ.get("JWT_SECRET", "change-me-in-prod")
     JWT_ALGORITHM: str = "HS256"
     ACCESS_TOKEN_EXPIRE_MINUTES: int = int(os.environ.get("ACCESS_TOKEN_EXPIRE_MINUTES", "60"))
